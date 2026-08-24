@@ -1,0 +1,15 @@
+line-length = 100
+target-version = "py311"
+
+[lint]
+select = ["E", "W", "F", "I", "B", "UP", "SIM"]
+ignore = [
+    "E501",  # line length is a formatter concern, not a lint failure
+]
+
+[lint.per-file-ignores]
+"tests/**" = ["F401"]
+
+[format]
+quote-style = "double"
+indent-style = "space"
