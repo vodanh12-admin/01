@@ -1,0 +1,32 @@
+[
+  {
+    "favorite": false,
+    "file_size": 16777216,
+    "last_played": "2026-08-24T07:24:17.034731+00:00",
+    "platform": "gba",
+    "play_count": 1,
+    "rom_name": "Pokemon - FireRed Version (USA, Europe) (Rev 1).gba",
+    "rom_path": "D:\\poket_AI\\file_games\\Pokemon - FireRed Version (USA, Europe) (Rev 1).gba",
+    "sha256": "729041b940afe031302d630fdbe57c0c145f3f7b6d9b8eca5e98678d0ca4d059"
+  },
+  {
+    "favorite": false,
+    "file_size": 2097152,
+    "last_played": "2026-08-24T07:24:00.710875+00:00",
+    "platform": "gbc",
+    "play_count": 1,
+    "rom_name": "Pokemon - Crystal Version (USA, Europe) (Rev 1).gbc",
+    "rom_path": "D:\\poket_AI\\file_games\\Pokemon - Crystal Version (USA, Europe) (Rev 1).gbc",
+    "sha256": "fdcc3c8c43813cf8731fc037d2a6d191bac75439c34b24ba1c27526e6acdc8a2"
+  },
+  {
+    "favorite": false,
+    "file_size": 1048576,
+    "last_played": "2026-08-24T07:17:56.549614+00:00",
+    "platform": "gb",
+    "play_count": 1,
+    "rom_name": "Pokemon - Red Version (USA, Europe) (SGB Enhanced).gb",
+    "rom_path": "D:\\poket_AI\\file_games\\Pokemon - Red Version (USA, Europe) (SGB Enhanced).gb",
+    "sha256": "5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b"
+  }
+]

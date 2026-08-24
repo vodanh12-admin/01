@@ -1,0 +1,704 @@
+[
+  {
+    "name": "The Fool",
+    "suit": "Major",
+    "number": 0,
+    "meaning_up": "Khởi đầu, Tự do, Ngây thơ, Phiêu lưu, Lý tưởng, Tự phát",
+    "meaning_rev": "Liều lĩnh, Bất cẩn, Mất tập trung, Ngờ nghệch, Cả tin, Nhàm chán",
+    "desc": "The Fool là lá bài của khởi đầu, tự do và những bước đi đầu tiên vào một hành trình chưa biết trước. Lá bài này mang năng lượng tươi mới, trong trẻo và đầy niềm tin, giống như khoả",
+    "image": "assets/tarot/the_fool.jpg"
+  },
+  {
+    "name": "The Magician",
+    "suit": "Major",
+    "number": 1,
+    "meaning_up": "Ý chí, Khao khát, Linh hoạt, Kỹ năng, Năng lực, Tập trung",
+    "meaning_rev": "Thao túng, Mưu mẹo, Lừa dối, Tài năng lãng phí, Ảo tưởng, Mất phương hướng",
+    "desc": "The Magician là lá bài của sức mạnh ý chí, sự sáng tạo và khả năng biến điều bên trong thành kết quả cụ thể bên ngoài. Nếu The Fool là bước khởi đầu đầy niềm tin, thì The Magician ",
+    "image": "assets/tarot/the_magician.jpg"
+  },
+  {
+    "name": "The High Priestess",
+    "suit": "Major",
+    "number": 2,
+    "meaning_up": "Trực giác, Tiềm thức, Bí ẩn, Tâm linh, Quyền năng cao hơn, Tiếng nói bên trong",
+    "meaning_rev": "Trực giác bị kìm nén, Động cơ ẩn, Hời hợt, Hoang mang, Mâu thuẫn nhận thức",
+    "desc": "The High Priestess là lá bài của trực giác, tri thức huyền bí và sự kết nối sâu sắc với vũ trụ. Nếu The Magician nói về việc dùng ý chí để tạo ra kết quả bên ngoài, thì The High Pr",
+    "image": "assets/tarot/the_high_priestess.jpg"
+  },
+  {
+    "name": "The Empress",
+    "suit": "Major",
+    "number": 3,
+    "meaning_up": "Nữ tính thiêng liêng, Gợi cảm, Sinh sôi, Nuôi dưỡng, Sáng tạo, Vẻ đẹp",
+    "meaning_rev": "Bất an, Áp đặt, Bỏ bê, Ngột ngạt, Thiếu phát triển, Trì trệ",
+    "desc": "The Empress là lá bài của sự sinh sôi, tình yêu, sự phong phú và năng lượng che chở. Nếu The High Priestess đưa ta vào thế giới thầm lặng của trực giác, thì The Empress đưa ta trở ",
+    "image": "assets/tarot/the_empress.jpg"
+  },
+  {
+    "name": "The Emperor",
+    "suit": "Major",
+    "number": 4,
+    "meaning_up": "Ổn định, Cấu trúc, Bảo vệ, Quyền lực, Kiểm soát, Thực tế",
+    "meaning_rev": "Độc đoán, Áp đặt, Cứng nhắc, Bướng bỉnh, Thiếu kỷ luật, Liều lĩnh",
+    "desc": "The Emperor là lá bài của quyền lực, kỷ luật, sự ổn định và trật tự. Nếu The Empress là năng lượng nuôi dưỡng để sự sống nở hoa, thì The Emperor là cấu trúc giúp sự sống ấy có nền ",
+    "image": "assets/tarot/the_emperor.jpg"
+  },
+  {
+    "name": "The Hierophant",
+    "suit": "Major",
+    "number": 5,
+    "meaning_up": "Truyền thống, Nhóm xã hội, Chuẩn mực, Tuân thủ, Giáo dục, Tri thức",
+    "meaning_rev": "Nổi loạn, Khác biệt, Không tuân thủ, Phương pháp mới, Thiếu hiểu biết",
+    "desc": "The Hierophant là lá bài của truyền thống, chuẩn mực đạo đức và tri thức tâm linh. Nếu The Emperor đại diện cho trật tự xã hội và quyền lực thực tế, thì The Hierophant đại diện cho",
+    "image": "assets/tarot/the_hierophant.jpg"
+  },
+  {
+    "name": "The Lovers",
+    "suit": "Major",
+    "number": 6,
+    "meaning_up": "tình yêu, hòa hợp, mối quan hệ, gắn kết",
+    "meaning_rev": "bất hòa, mất cân bằng, do dự, lưỡng lự",
+    "desc": "The Lovers không chỉ là lá bài về tình yêu đôi lứa, mà còn là chương hùng ca về sự lựa chọn, sự hợp nhất và tiếng nói sâu thẳm của giá trị cá nhân. Khi lá bài này xuất hiện, vũ trụ",
+    "image": "assets/tarot/the_lovers.jpg"
+  },
+  {
+    "name": "The Chariot",
+    "suit": "Major",
+    "number": 7,
+    "meaning_up": "thành công, chiến thắng, quyết tâm, ý chí kiên định, sức mạnh ý chí, nghị lực",
+    "meaning_rev": "mất kiểm soát, hỗn loạn, thiếu định hướng, lạc lối, mục tiêu không rõ ràng",
+    "desc": "The Chariot, lá bài mang số 7 trong bộ Ẩn Chính, là hiện thân của ý chí, sự kiểm soát và chiến thắng. Nó là tiếng vang của những cuộc diễu hành khải hoàn, nơi người anh hùng, sau b",
+    "image": "assets/tarot/the_chariot.jpg"
+  },
+  {
+    "name": "Strength",
+    "suit": "Major",
+    "number": 8,
+    "meaning_up": "sức mạnh nội tâm, lòng dũng cảm, lòng trắc ẩn, sự thuyết phục",
+    "meaning_rev": "nghi ngờ bản thân, yếu đuối, bất an, thiếu năng lượng, cảm xúc mất kiểm soát",
+    "desc": "Trong tình yêu, Strength đại diện cho một mối quan hệ được xây dựng trên nền tảng của sự tôn trọng, kiên nhẫn và đam mê sâu sắc. Mối liên kết này đã vượt qua những sóng gió ban đầu",
+    "image": "assets/tarot/strength.jpg"
+  },
+  {
+    "name": "The Hermit",
+    "suit": "Major",
+    "number": 9,
+    "meaning_up": "Trí tuệ, Thông thái, Tìm kiếm bản thân, Chiêm nghiệm, Giác ngộ, Khai sáng",
+    "meaning_rev": "Cô đơn, Cô lập, Trốn tránh, Né tránh, Tự tách biệt, Khép kín",
+    "desc": "Ẩn mình trên đỉnh núi tuyết, The Hermit là hiện thân cho cuộc hành trình đi vào bên trong, một cuộc tìm kiếm tri thức và sự thật không nằm ở thế giới ồn ào bên ngoài, mà ở sâu thẳm",
+    "image": "assets/tarot/the_hermit.jpg"
+  },
+  {
+    "name": "Wheel of Fortune",
+    "suit": "Major",
+    "number": 10,
+    "meaning_up": "may mắn, vận may, nghiệp, luật nhân quả, chu kỳ cuộc sống, vòng tuần hoàn",
+    "meaning_rev": "vận rủi, xui xẻo, chống đối thay đổi, trì trệ",
+    "desc": "Khi Wheel of Fortune xuất hiện ở chiều thẳng đứng, mô tả năng lượng của một chu kỳ mới đang bắt đầu, vận may sẽ đến, các yếu tố bên ngoài có thể thay đổi một cách tích cực mà bạn k",
+    "image": "assets/tarot/wheel_of_fortune.jpg"
+  },
+  {
+    "name": "Justice",
+    "suit": "Major",
+    "number": 11,
+    "meaning_up": "Công lý, Công bằng, Sự thật, Trung thực, Chính trực, Luật pháp",
+    "meaning_rev": "Bất công, Thiếu trung thực, Mất cân bằng, Thiên vị, Gian lận, Dối trá",
+    "desc": "Khi Justice xuất hiện ở chiều thẳng đứng, mô tả năng lượng của sự công bằng, hợp lý, và trách nhiệm. Nó báo hiệu rằng sự thật và công lý sẽ được minh định, đồng thời nhấn mạnh vào ",
+    "image": "assets/tarot/justice.jpg"
+  },
+  {
+    "name": "The Hanged Man",
+    "suit": "Major",
+    "number": 12,
+    "meaning_up": "buông bỏ, chấp nhận hy sinh, thay đổi góc nhìn, phát triển tâm linh, giác ngộ",
+    "meaning_rev": "trì trệ, bế tắc, không chịu thay đổi, bất mãn, thiếu quyết đoán",
+    "desc": "The Hanged Man – Hành Trình Trỗi Dậy Qua Sự Tĩnh Lặng",
+    "image": "assets/tarot/the_hanged_man.jpg"
+  },
+  {
+    "name": "Death",
+    "suit": "Major",
+    "number": 13,
+    "meaning_up": "Chuyển hóa tâm linh, Tái sinh, Khởi đầu mới, Kết thúc để tái tạo",
+    "meaning_rev": "Bế tắc, Không thể tiến lên, Kháng cự sự thay đổi, Níu kéo quá khứ",
+    "desc": "Death trong Tarot không phải là dấu chấm hết, mà là biểu tượng của sự chuyển hóa sâu sắc. Khi Death xuất hiện ở chiều thẳng đứng, nó mời gọi bạn nhìn nhận lại sự kết thúc của một g",
+    "image": "assets/tarot/death.jpg"
+  },
+  {
+    "name": "Temperance",
+    "suit": "Major",
+    "number": 14,
+    "meaning_up": "Cân bằng, Hài hòa, Tiết chế, Điều độ, Dung hòa",
+    "meaning_rev": "Mất cân bằng, Thiếu kiểm soát, Cực đoan, Xung đột, Bất hòa",
+    "desc": "Temperance (Lá Thượng Lưu) là biểu tượng của sự hòa hợp, cân bằng và sự điều hòa sâu sắc giữa các yếu tố trong cuộc sống. Khi lá bài này xuất hiện, nó như một lời nhắc nhở nhẹ nhàn",
+    "image": "assets/tarot/temperance.jpg"
+  },
+  {
+    "name": "The Devil",
+    "suit": "Major",
+    "number": 15,
+    "meaning_up": "Nghiện ngập, Sự trói buộc, Ham muốn vật chất, Sa đọa",
+    "meaning_rev": "Vượt qua nghiện ngập, Giải thoát, Lấy lại sức mạnh, Phá vỡ xiềng xích",
+    "desc": "The Devil - Hào Quang Ám Ảnh và Sự Giam Giữ Tâm Linh",
+    "image": "assets/tarot/the_devil.jpg"
+  },
+  {
+    "name": "The Tower",
+    "suit": "Major",
+    "number": 16,
+    "meaning_up": "Thay đổi đột ngột, Biến động lớn, Hỗn loạn, Sụp đổ, Sự thật phơi bày",
+    "meaning_rev": "Chống lại sự thay đổi, Né tránh thảm kịch, Thoát hiểm trong gang tấc, Sửa chữa hậu quả, Tái thiết",
+    "desc": "Khi The Tower xuất hiện ở chiều thẳng đứng, nó báo hiệu một sự thay đổi đột ngột, gây sốc và không thể tránh khỏi. Những nền tảng mà bạn tin là vững chắc bỗng dưng rung chuyển và s",
+    "image": "assets/tarot/the_tower.jpg"
+  },
+  {
+    "name": "The Star",
+    "suit": "Major",
+    "number": 17,
+    "meaning_up": "Hy vọng, Cảm hứng, Sự đổi mới, Chữa lành, Tái sinh",
+    "meaning_rev": "Tuyệt vọng, Thiếu niềm tin, Sự mất phương hướng, Thất vọng",
+    "desc": "Khi The Star xuất hiện ở chiều thẳng đứng, nó mang đến một luồng năng lượng thanh tẩy và đầy cảm hứng. Đây là khoảnh khắc bạn kết nối lại với bản chất thật của mình, với niềm tin v",
+    "image": "assets/tarot/the_star.jpg"
+  },
+  {
+    "name": "The Moon",
+    "suit": "Major",
+    "number": 18,
+    "meaning_up": "Ảo ảnh, Nỗi sợ hãi, Lo lắng, Bất an",
+    "meaning_rev": "Giải tỏa nỗi sợ, Vượt qua sợ hãi, Bối rối nội tâm",
+    "desc": "Khi The Moon xuất hiện ở chiều thẳng đứng, nó báo hiệu một giai đoạn mà ranh giới giữa thực và ảo trở nên mờ nhoè. Đây là lúc trực giác của bạn lên tiếng mạnh mẽ nhất, nhưng cũng l",
+    "image": "assets/tarot/the_moon.jpg"
+  },
+  {
+    "name": "The Sun",
+    "suit": "Major",
+    "number": 19,
+    "meaning_up": "Hạnh phúc, Niềm vui, Sức sống, Thành công, Vinh quang, Vạn sự như ý",
+    "meaning_rev": "Buồn bã, Bi quan, Mờ mịt, Chậm trễ, Trì hoãn, Kết quả đến muộn",
+    "desc": "Sau một hành trình dài qua những thử thách của bóng tối, The Sun hiện ra như một lời hứa về bình minh rực rỡ. Đây là lá bài của sự sống, của niềm vui thuần khiết và sự thật được ph",
+    "image": "assets/tarot/the_sun.jpg"
+  },
+  {
+    "name": "Judgement",
+    "suit": "Major",
+    "number": 20,
+    "meaning_up": "Thức tỉnh, Đánh giá, Phán quyết, Tái sinh, Lời kêu gọi",
+    "meaning_rev": "Nghi ngờ bản thân, Trì trệ, Bế tắc, Chần chừ, Không đối mặt",
+    "desc": "Judgement là lá bài của sự thức tỉnh, sự tái sinh và lời mời gọi nhìn nhận lại chính mình với sự công bằng và tỉnh thức sâu sắc. Khi lá bài này xuất hiện, nó gióng lên tiếng chuông",
+    "image": "assets/tarot/judgement.jpg"
+  },
+  {
+    "name": "The World",
+    "suit": "Major",
+    "number": 21,
+    "meaning_up": "Hoàn thành, Thành tựu, Viên mãn, Kết thúc một chu trình",
+    "meaning_rev": "Chưa hoàn tất, Trì hoãn, Thiếu sự kết thúc, Bế tắc",
+    "desc": "The World là lá bài đại diện cho sự viên mãn, hoàn thiện và chu kỳ trọn vẹn. Đây là điểm dừng chân sau một hành trình dài, biểu tượng của thành công, sự hòa hợp và cảm giác an yên ",
+    "image": "assets/tarot/the_world.jpg"
+  },
+  {
+    "name": "Ace of Wands",
+    "suit": "Wands",
+    "number": 1,
+    "meaning_up": "sáng tạo, nguồn cảm hứng, khởi đầu mới, cơ hội mới, tiềm năng",
+    "meaning_rev": "trì hoãn, trở ngại, bế tắc sáng tạo, thiếu ý tưởng",
+    "desc": "Ace of Wands là ngọn lửa đầu tiên lóe sáng, biểu tượng của sự khởi đầu đầy năng lượng, đam mê và cảm hứng sáng tạo. Khi lá bài xuất hiện, nó như một lời mời gọi hướng về phía trước",
+    "image": "assets/tarot/ace_of_wands.jpg"
+  },
+  {
+    "name": "Two of Wands",
+    "suit": "Wands",
+    "number": 2,
+    "meaning_up": "Tiến bộ, Hoạch định, Ra quyết định",
+    "meaning_rev": "Bồn chồn, Lo sợ điều chưa biết, E ngại tương lai",
+    "desc": "Khi Two of Wands xuất hiện ở chiều thẳng đứng, nó báo hiệu một giai đoạn lập kế hoạch và đưa ra quyết định quan trọng. Bạn đang đứng ở một vị trí quyền lực, nhìn ra thế giới với vô",
+    "image": "assets/tarot/two_of_wands.jpg"
+  },
+  {
+    "name": "Three of Wands",
+    "suit": "Wands",
+    "number": 3,
+    "meaning_up": "tiến triển, mở rộng, cơ hội quốc tế, viễn cảnh",
+    "meaning_rev": "thiếu tầm nhìn, do dự, trì hoãn, cản trở",
+    "desc": "Khi Three of Wands xuất hiện ở chiều thẳng đứng, nó mang đến một luồng năng lượng của sự mở rộng, tiến bộ và viễn cảnh. Bạn đã gieo những hạt mầm đầu tiên, và giờ là lúc chứng kiến",
+    "image": "assets/tarot/three_of_wands.jpg"
+  },
+  {
+    "name": "Four of Wands",
+    "suit": "Wands",
+    "number": 4,
+    "meaning_up": "Ăn mừng, Lễ kỷ niệm, Hỷ sự, Đoàn tụ, Hòa hợp, Hạnh phúc gia đình",
+    "meaning_rev": "Bất ổn, Không ổn định, Mâu thuẫn gia đình, Gia đạo lục đục, Tan vỡ",
+    "desc": "Four of Wands là một trong những lá bài rạng rỡ và ấm áp nhất trong bộ Gậy. Nó không nói về những trận chiến hay cuộc chinh phục, mà về khoảnh khắc bình yên sau khi trở về, về niềm",
+    "image": "assets/tarot/four_of_wands.jpg"
+  },
+  {
+    "name": "Five of Wands",
+    "suit": "Wands",
+    "number": 5,
+    "meaning_up": "Cạnh tranh, Đối đầu, Bất đồng, Xung đột, Thử thách",
+    "meaning_rev": "Thỏa hiệp, Nhượng bộ, Tránh đối đầu, Xoa dịu, Căng thẳng nội tâm, Mâu thuẫn nội tại",
+    "desc": "Khi Five of Wands xuất hiện ở chiều thẳng đứng, mô tả năng lượng của sự cạnh tranh và thử thách với sắc thái không hẳn là tiêu cực mà còn là sự kích thích để bạn phát triển bản thâ",
+    "image": "assets/tarot/five_of_wands.jpg"
+  },
+  {
+    "name": "Six of Wands",
+    "suit": "Wands",
+    "number": 6,
+    "meaning_up": "thành công, chiến thắng, vinh quang, sự công nhận, được tán dương, danh tiếng",
+    "meaning_rev": "thất bại, thua cuộc, không được công nhận, bị lãng quên, lời hứa bị phá vỡ, thất hứa",
+    "desc": "Six of Wands là biểu tượng của chiến thắng và sự công nhận, như một ánh sáng rực rỡ soi chiếu trên con đường bạn đã đi qua. Lá bài mang năng lượng của sự thành công được nhìn thấy ",
+    "image": "assets/tarot/six_of_wands.jpg"
+  },
+  {
+    "name": "Seven of Wands",
+    "suit": "Wands",
+    "number": 7,
+    "meaning_up": "Bảo vệ quan điểm, Dũng cảm, Kiên định lập trường, Đối mặt thử thách",
+    "meaning_rev": "Bị áp đảo, Choáng ngợp, Dao động, Thiếu can đảm",
+    "desc": "Seven of Wands là biểu tượng của sự kiên cường, tinh thần chiến đấu và sự bảo vệ chính mình trong những thử thách bất ngờ. Khi lá bài này xuất hiện, nó khơi dậy sức mạnh nội tại, l",
+    "image": "assets/tarot/seven_of_wands.jpg"
+  },
+  {
+    "name": "Eight of Wands",
+    "suit": "Wands",
+    "number": 8,
+    "meaning_up": "Hành động nhanh chóng, Tiến triển nhanh, Tốc độ",
+    "meaning_rev": "Chậm trễ, Trì hoãn, Bỏ lỡ cơ hội, Đình trệ",
+    "desc": "Eight of Wands là lá bài tượng trưng cho vận tốc, hành động nhanh chóng và sự tiến triển không ngừng. Khi xuất hiện ở chiều thẳng đứng, nó mang đến một nguồn năng lượng đầy sinh kh",
+    "image": "assets/tarot/eight_of_wands.jpg"
+  },
+  {
+    "name": "Nine of Wands",
+    "suit": "Wands",
+    "number": 9,
+    "meaning_up": "kiên trì, bền bỉ, dũng cảm, ý chí kiên cường, đứng vững",
+    "meaning_rev": "bướng bỉnh, cố chấp, thiếu tin tưởng, nghi ngờ, mất niềm tin",
+    "desc": "Khi lá Nine of Wands xuất hiện ở chiều thẳng đứng, ta nhìn thấy hình ảnh của một chiến binh mệt mỏi nhưng không chịu khuất phục. Lá bài vừa kể câu chuyện về sự kiên trì, sức chịu đ",
+    "image": "assets/tarot/nine_of_wands.jpg"
+  },
+  {
+    "name": "Ten of Wands",
+    "suit": "Wands",
+    "number": 10,
+    "meaning_up": "gánh nặng, quá tải, áp lực, kiệt sức",
+    "meaning_rev": "giải thoát gánh nặng, buông bỏ áp lực, nhẹ nhõm, giải tỏa căng thẳng",
+    "desc": "Ở chiều ngược, Ten of Wands mang đến năng lượng hoàn toàn khác: lời mời gọi buông bỏ, giải phóng những áp lực nặng nề không còn xứng đáng gánh vác. Đây là dấu hiệu cho thấy bạn đã ",
+    "image": "assets/tarot/ten_of_wands.jpg"
+  },
+  {
+    "name": "Page of Wands",
+    "suit": "Wands",
+    "number": 11,
+    "meaning_up": "Tin tức thú vị, Khởi đầu mới mẻ, Niềm đam mê, Cuộc phiêu lưu, Sự khám phá, Nhiệt huyết",
+    "meaning_rev": "Tin xấu, Sự trì hoãn, Thiếu nhiệt tình, Thông tin sai lệch, Sự thiếu kinh nghiệm, Hứa hẹn viển vông",
+    "desc": "Khi Page of Wands xuất hiện ở chiều thẳng đứng, năng lượng của nó toát lên sự nhiệt huyết, hứng khởi và ý chí khám phá không ngừng. Đây là lúc bạn cảm nhận được lửa nội tại rực sán",
+    "image": "assets/tarot/page_of_wands.jpg"
+  },
+  {
+    "name": "Knight of Wands",
+    "suit": "Wands",
+    "number": 12,
+    "meaning_up": "Năng lượng dồi dào, Nhiệt huyết, Hăng hái, Phấn khởi, Dũng cảm, Can đảm",
+    "meaning_rev": "Liều lĩnh, Thiếu thận trọng, Bốc đồng, Nóng vội, Lạc lối, Thiếu định hướng",
+    "desc": "Knight of Wands: Ngọn lửa của sự dấn thân và nhiệt huyết bất tận",
+    "image": "assets/tarot/knight_of_wands.jpg"
+  },
+  {
+    "name": "Queen of Wands",
+    "suit": "Wands",
+    "number": 13,
+    "meaning_up": "Tự tin, Can đảm, Sức hút",
+    "meaning_rev": "Ghen tỵ, Nóng nảy, Ích kỷ",
+    "desc": "Queen of Wands — Nữ Hoàng của Ngọn Lửa Sáng Tạo và Quyền Năng",
+    "image": "assets/tarot/queen_of_wands.jpg"
+  },
+  {
+    "name": "King of Wands",
+    "suit": "Wands",
+    "number": 14,
+    "meaning_up": "Thủ lĩnh bẩm sinh, Người có tầm nhìn, Nhà kiến tạo, Sáng tạo",
+    "meaning_rev": "Bốc đồng, Thiếu kiềm chế, Kỳ vọng thái quá, Tham vọng mù quáng",
+    "desc": "King of Wands trong tình bạn là biểu tượng của người bạn trung thành, nhiệt thành và luôn sẵn sàng hỗ trợ. Bạn có thể dựa vào họ trong những lúc khó khăn, bởi họ bằng lòng đứng ra ",
+    "image": "assets/tarot/king_of_wands.jpg"
+  },
+  {
+    "name": "Ace of Cups",
+    "suit": "Cups",
+    "number": 1,
+    "meaning_up": "Khởi đầu mới, Hạnh phúc, Thức tỉnh cảm xúc, Tình yêu mới, Niềm vui, Cảm xúc dâng trào",
+    "meaning_rev": "Đau khổ, Kìm nén cảm xúc, Mất tự tin, Bế tắc cảm xúc, Tự ti, Cảm xúc tiêu cực",
+    "desc": "Giữa cõi vô hình, một bàn tay từ đám mây vươn ra, trao tặng chiếc cốc thiêng liêng. Ace of Cups, lá bài số một của nguyên tố Nước, là món quà khởi đầu của cảm xúc, tình yêu và sự k",
+    "image": "assets/tarot/ace_of_cups.jpg"
+  },
+  {
+    "name": "Two of Cups",
+    "suit": "Cups",
+    "number": 2,
+    "meaning_up": "Hợp tác, Hòa hợp, Kết nối cảm xúc, Đồng điệu tâm hồn, Tình yêu đôi lứa",
+    "meaning_rev": "Bất hòa, Mâu thuẫn, Xung đột, Hiểu lầm, Thiếu kết nối",
+    "desc": "Lá bài Two of Cups (Hai Cốc) là một trong những hình ảnh đẹp đẽ và ấm áp nhất trong bộ bài Tarot. Nó nói về sự kết nối, sự hợp nhất và vẻ đẹp nảy sinh khi hai tâm hồn gặp gỡ, giao ",
+    "image": "assets/tarot/two_of_cups.jpg"
+  },
+  {
+    "name": "Three of Cups",
+    "suit": "Cups",
+    "number": 3,
+    "meaning_up": "ăn mừng, tình bạn, hạnh phúc, sum họp, vui vẻ",
+    "meaning_rev": "xao nhãng các mối quan hệ, phản bội, thất vọng, cô lập, gian lận",
+    "desc": "Khi Three of Cups xuất hiện ở chiều thẳng đứng, nó mang đến một luồng năng lượng tươi vui, rộn rã và đầy kết nối. Đây là thời điểm để ăn mừng, để mở lòng và để tận hưởng những mối ",
+    "image": "assets/tarot/three_of_cups.jpg"
+  },
+  {
+    "name": "Four of Cups",
+    "suit": "Cups",
+    "number": 4,
+    "meaning_up": "Buồn chán, Trì trệ, Thụ động, Không hài lòng",
+    "meaning_rev": "Nắm bắt cơ hội, Động lực mới, Háo hức trở lại, Vượt qua bế tắc",
+    "desc": "Four of Cups là lá bài của sự trầm ngâm, một khoảng lặng cần thiết giữa dòng chảy hối hả của cuộc đời. Nó xuất hiện khi ta đang mải mê nhìn vào những gì đã có hoặc đã mất, mà quên ",
+    "image": "assets/tarot/four_of_cups.jpg"
+  },
+  {
+    "name": "Five of Cups",
+    "suit": "Cups",
+    "number": 5,
+    "meaning_up": "Hối tiếc, Thất bại, Thất vọng, Bi quan, Ân hận, Chán nản",
+    "meaning_rev": "Vượt qua trở ngại, Tự tha thứ, Buông bỏ, Tiến về phía trước, Khắc phục khó khăn, Khoan dung với bản thân",
+    "desc": "Trong khu vườn tĩnh lặng của tâm hồn, có những góc khuất mà chúng ta ít khi muốn nhìn lại. Đó là nơi những chiếc ly cảm xúc đã đổ, để lại những vệt loang lổ của tiếc nuối và mất má",
+    "image": "assets/tarot/five_of_cups.jpg"
+  },
+  {
+    "name": "Six of Cups",
+    "suit": "Cups",
+    "number": 6,
+    "meaning_up": "hoài niệm, ký ức tuổi thơ, sự ngây thơ, trong sáng, niềm vui, hạnh phúc",
+    "meaning_rev": "sống trong quá khứ, mắc kẹt quá khứ, thiếu sự hồn nhiên, mất đi sự vui tươi",
+    "desc": "Trong dòng chảy bất tận của thời gian, có những khoảnh khắc ta muốn neo lại mãi mãi. Đó là những miền ký ức ngọt ngào, nơi tâm hồn được trở về với sự ngây thơ, trong trẻo và an toà",
+    "image": "assets/tarot/six_of_cups.jpg"
+  },
+  {
+    "name": "Seven of Cups",
+    "suit": "Cups",
+    "number": 7,
+    "meaning_up": "Cơ hội, Lựa chọn phong phú, Ước mơ viển vông, Mộng tưởng, Ảo giác, Ảo vọng",
+    "meaning_rev": "Sắp xếp lại, Xác định lại, Làm rõ mục tiêu, Hết choáng ngợp, Đưa ra quyết định, Tập trung",
+    "desc": "Khi lá Seven of Cups xuất hiện, nó đưa chúng ta vào một không gian mơ màng, nơi những giấc mơ, sự lựa chọn và những cám dỗ chuyển động liên tục trong tâm hồn. Lá bài này là lời nhắ",
+    "image": "assets/tarot/seven_of_cups.jpg"
+  },
+  {
+    "name": "Eight of Cups",
+    "suit": "Cups",
+    "number": 8,
+    "meaning_up": "Buông bỏ, Rời đi, Quay lưng bước đi, Từ bỏ quá khứ",
+    "meaning_rev": "Trì trệ, Bế tắc, Giả tạo hạnh phúc, Che giấu nỗi buồn",
+    "desc": "Ở chiều ngược, Eight of Cups tỏ ra là một dấu hiệu của sự ngần ngại, bế tắc khi bạn dường như mắc kẹt trong vùng an toàn mặc dù biết rõ sự bất mãn đang ngày một lớn. Bạn có thể đan",
+    "image": "assets/tarot/eight_of_cups.jpg"
+  },
+  {
+    "name": "Nine of Cups",
+    "suit": "Cups",
+    "number": 9,
+    "meaning_up": "Điều ước thành hiện thực, Giấc mơ viên mãn, Sự sung túc, Hạnh phúc trọn vẹn",
+    "meaning_rev": "Giấc mơ tan vỡ, Thất vọng, Buồn bã, Không đạt được mong muốn",
+    "desc": "Khi xuất hiện ngược, Nine of Cups cảnh báo sự lệ thuộc vào ảo tưởng hoặc cảm giác thiếu thỏa mãn sâu sắc. Năng lượng viên mãn bị xoay ngược, thể hiện tâm hồn khát khao mà chưa tìm ",
+    "image": "assets/tarot/nine_of_cups.jpg"
+  },
+  {
+    "name": "Ten of Cups",
+    "suit": "Cups",
+    "number": 10,
+    "meaning_up": "hạnh phúc, gia đình viên mãn, hòa hợp, bình yên, niềm vui trọn vẹn",
+    "meaning_rev": "bất hòa, xung đột gia đình, chia ly, tan vỡ, thiếu hòa thuận",
+    "desc": "Khi Ten of Cups xuất hiện ở chiều thẳng đứng, nó mô tả năng lượng của chuỗi cảm xúc hạnh phúc trọn vẹn, hòa hợp và yên bình tỏa sáng từ bên trong, bao bọc cuộc sống bằng màu sắc ấm",
+    "image": "assets/tarot/ten_of_cups.jpg"
+  },
+  {
+    "name": "Page of Cups",
+    "suit": "Cups",
+    "number": 11,
+    "meaning_up": "Sự hồn nhiên, Lý tưởng hóa, Tuổi trẻ, Tin vui, Thông điệp cảm xúc",
+    "meaning_rev": "Thiếu trưởng thành, Non nớt (tiêu cực), Mơ mộng hão huyền, Bế tắc sáng tạo, Mất cảm hứng",
+    "desc": "Đối với người độc thân, Page of Cups là một tín hiệu đáng yêu. Bạn có thể đang bắt đầu một cơn say nắng, nhận được một lời tỏ tình bất ngờ, hoặc đơn giản là trái tim bạn đang rộng ",
+    "image": "assets/tarot/page_of_cups.jpg"
+  },
+  {
+    "name": "Knight of Cups",
+    "suit": "Cups",
+    "number": 12,
+    "meaning_up": "Lời cầu hôn lãng mạn, Lời tỏ tình, Sự quyến rũ",
+    "meaning_rev": "Trí tưởng tượng thái quá, Ghen tuông, Tính khí thất thường",
+    "desc": "Knight of Cups là lá bài của những sứ giả lãng mạn, của những lời mời gọi từ trái tim và hành trình đi theo tiếng gọi của cảm xúc. Chàng Kỵ sĩ này không phi nước đại như Kỵ sĩ Kiếm",
+    "image": "assets/tarot/knight_of_cups.jpg"
+  },
+  {
+    "name": "Queen of Cups",
+    "suit": "Cups",
+    "number": 13,
+    "meaning_up": "An toàn cảm xúc, Trực giác, Thấu cảm, Lòng trắc ẩn",
+    "meaning_rev": "Bất ổn cảm xúc, Thao túng, Thiếu tự tin, Ghen tuông",
+    "desc": "Queen of Cups là biểu tượng của sự thấu cảm sâu sắc, cảm xúc phong phú và khả năng kết nối với cõi nội tâm một cách tinh tế. Khi lá bài này xuất hiện, nó mở ra cánh cửa dẫn vào thế",
+    "image": "assets/tarot/queen_of_cups.jpg"
+  },
+  {
+    "name": "King of Cups",
+    "suit": "Cups",
+    "number": 14,
+    "meaning_up": "Từ bi, Nhân ái, Thấu hiểu, Khéo léo, Ngoại giao, Điềm tĩnh",
+    "meaning_rev": "Non nớt cảm xúc, Thiếu trưởng thành cảm xúc, Bất ổn cảm xúc, Thất thường, Thay đổi tâm trạng",
+    "desc": "Trong thế giới của bộ Cups, nơi cảm xúc là đại dương và trái tim là la bàn, King of Cups chính là vị vua cai trị tối cao. Ngài không chỉ là người làm chủ vương quốc của nước, mà cò",
+    "image": "assets/tarot/king_of_cups.jpg"
+  },
+  {
+    "name": "Ace of Swords",
+    "suit": "Swords",
+    "number": 1,
+    "meaning_up": "Sự thật, Minh bạch, Đột phá, Ý tưởng mới, Sáng suốt",
+    "meaning_rev": "Mơ hồ, Bối rối, Thất bại, Bế tắc, Thiếu rõ ràng",
+    "desc": "Ace of Swords là lá bài mở ra cánh cửa của trí tuệ sắc bén và sự khởi đầu của những ý tưởng mới mẻ. Khi chiếc kiếm này xuất hiện, nó mang đến sức mạnh của sự sáng suốt cùng khả năn",
+    "image": "assets/tarot/ace_of_swords.jpg"
+  },
+  {
+    "name": "Two of Swords",
+    "suit": "Swords",
+    "number": 2,
+    "meaning_up": "Quyết định, Bế tắc, Cảm xúc bị kìm nén, Thế khó xử, Lựa chọn khó khăn",
+    "meaning_rev": "Thiếu quyết đoán, Hoang mang, Bối rối, Quá tải thông tin, Do dự",
+    "desc": "Khi Two of Swords xuất hiện ở chiều thẳng đứng, mô tả năng lượng của sự tạm ngưng, cân bằng nội tâm trước những lựa chọn khó khăn. Đây là thời điểm bạn bị kẹt giữa hai dòng suy ngh",
+    "image": "assets/tarot/two_of_swords.jpg"
+  },
+  {
+    "name": "Three of Swords",
+    "suit": "Swords",
+    "number": 3,
+    "meaning_up": "Đau khổ, Tan vỡ, Mất mát, Tổn thương, Chia ly",
+    "meaning_rev": "Hồi phục, Chữa lành, Tha thứ, Buông bỏ, Vượt qua đau khổ",
+    "desc": "Khi lá bài Three of Swords xuất hiện, ta như nghe thấy tiếng kim nhọn xuyên qua trái tim, một âm thanh đau đớn nhưng cũng rất thật. Đó là hình ảnh của sự tổn thương sâu sắc, của sự",
+    "image": "assets/tarot/three_of_swords.jpg"
+  },
+  {
+    "name": "Four of Swords",
+    "suit": "Swords",
+    "number": 4,
+    "meaning_up": "nghỉ ngơi, tĩnh dưỡng, thiền định, suy tư, tạm ngừng",
+    "meaning_rev": "kiệt sức, căng thẳng, lo âu, bất an, áp lực, làm việc quá sức",
+    "desc": "Khi Four of Swords xuất hiện ở chiều thẳng đứng, nó mô tả năng lượng của sự tạm nghỉ, phục hồi và suy ngẫm sâu sắc. Bạn như đang được che chở trong không gian yên bình, nơi mà mọi ",
+    "image": "assets/tarot/four_of_swords.jpg"
+  },
+  {
+    "name": "Five of Swords",
+    "suit": "Swords",
+    "number": 5,
+    "meaning_up": "Xung đột, Mâu thuẫn, Thất bại, Thắng lợi cay đắng, Chiến thắng bằng mọi giá",
+    "meaning_rev": "Mâu thuẫn dai dẳng, Khó khăn hòa giải, Không chịu buông bỏ, Đối mặt hậu quả, Bị mắc kẹt trong xung đột",
+    "desc": "Trái ngược với năng lượng đấu tranh căng thẳng của chiều thẳng đứng, khi Five of Swords xuất hiện ở chiều ngược, nó là dấu hiệu của sự hối lỗi, sự nhượng bộ và mong muốn cứu vãn nh",
+    "image": "assets/tarot/five_of_swords.jpg"
+  },
+  {
+    "name": "Six of Swords",
+    "suit": "Swords",
+    "number": 6,
+    "meaning_up": "Chuyển mình, Tiến về phía trước, Rời bỏ quá khứ, Di chuyển",
+    "meaning_rev": "Mắc kẹt, Bế tắc, Không thể tiến lên, Trì hoãn",
+    "desc": "Khi Six of Swords xuất hiện ở chiều thẳng đứng, lá bài mang thông điệp về sự dịch chuyển trên con đường của sự trưởng thành. Đây là thời khắc bạn rời bỏ những khó khăn, những tranh",
+    "image": "assets/tarot/six_of_swords.jpg"
+  },
+  {
+    "name": "Seven of Swords",
+    "suit": "Swords",
+    "number": 7,
+    "meaning_up": "lừa dối, chiến lược, mưu mẹo, lén lút, gian lận",
+    "meaning_rev": "thú tội, bị lộ tẩy, phơi bày sự thật, đối mặt hậu quả",
+    "desc": "Seven of Swords là một lời thì thầm trong bóng tối, một kế hoạch được vạch ra trong im lặng. Nó không phải là tiếng gươm đao vang dội của trận chiến, mà là tiếng bước chân rón rén ",
+    "image": "assets/tarot/seven_of_swords.jpg"
+  },
+  {
+    "name": "Eight of Swords",
+    "suit": "Swords",
+    "number": 8,
+    "meaning_up": "Bị mắc kẹt, Bị giới hạn, Tâm lý nạn nhân, Cảm thấy bất lực",
+    "meaning_rev": "Giải thoát, Thoát khỏi xiềng xích, Cái nhìn mới, Quan điểm khách quan",
+    "desc": "Eight of Swords là lá bài của sự giam cầm, nhưng không phải bởi những song sắt hữu hình. Đây là nhà tù của tâm trí, được dựng nên từ chính những suy nghĩ, nỗi sợ và niềm tin giới h",
+    "image": "assets/tarot/eight_of_swords.jpg"
+  },
+  {
+    "name": "Nine of Swords",
+    "suit": "Swords",
+    "number": 9,
+    "meaning_up": "lo lắng, sợ hãi, ám ảnh, bất an, phiền muộn, tuyệt vọng",
+    "meaning_rev": "tìm kiếm giúp đỡ, chấp nhận sự thật, buông bỏ gánh nặng, vượt qua khó khăn, tia hy vọng",
+    "desc": "Trong một trải bài tình yêu, Nine of Swords thẳng đứng là một dấu hiệu của sự bất an và đau khổ sâu sắc. Nếu đang độc thân, bạn có thể đang bị ám ảnh bởi những tổn thương từ mối qu",
+    "image": "assets/tarot/nine_of_swords.jpg"
+  },
+  {
+    "name": "Ten of Swords",
+    "suit": "Swords",
+    "number": 10,
+    "meaning_up": "chạm đáy, thất bại, sụp đổ, tan vỡ, kết thúc đau khổ",
+    "meaning_rev": "hồi phục, vượt qua khó khăn, khởi đầu mới, tái sinh",
+    "desc": "Ten of Swords là một trong những lá bài mang hình ảnh gây ám ảnh nhất trong bộ Tarot. Một thân người nằm úp, bị mười thanh kiếm găm chặt trên lưng, dưới một bầu trời đen kịt. Nhưng",
+    "image": "assets/tarot/ten_of_swords.jpg"
+  },
+  {
+    "name": "Page of Swords",
+    "suit": "Swords",
+    "number": 11,
+    "meaning_up": "sự tò mò, khám phá, ý tưởng mới, khởi đầu mới, khao khát kiến thức, học hỏi",
+    "meaning_rev": "lừa dối, mánh khóe, chỉ nói mà không làm, ba hoa, lời hứa suông",
+    "desc": "Page of Swords là một biểu tượng của trí tuệ sắc bén, sự nhanh nhẹn của suy nghĩ và tinh thần sẵn sàng đối mặt với thách thức. Khi lá bài này xuất hiện, nó mang theo năng lượng của",
+    "image": "assets/tarot/page_of_swords.jpg"
+  },
+  {
+    "name": "Knight of Swords",
+    "suit": "Swords",
+    "number": 12,
+    "meaning_up": "hành động dứt khoát, bốc đồng, bảo vệ niềm tin",
+    "meaning_rev": "giận dữ, gây hấn, thiếu suy nghĩ",
+    "desc": "Khi Knight of Swords xuất hiện ở chiều thẳng đứng, mô tả năng lượng một chiến binh trẻ tuổi lao vào cuộc đời với sự nóng bỏng của lý trí sắc bén và hành động nhanh nhạy. Anh ta là ",
+    "image": "assets/tarot/knight_of_swords.jpg"
+  },
+  {
+    "name": "Queen of Swords",
+    "suit": "Swords",
+    "number": 13,
+    "meaning_up": "độc lập, tự chủ, phán đoán khách quan, lý trí sắc bén, thiết lập ranh giới rõ ràng",
+    "meaning_rev": "lạnh lùng, vô cảm, cay nghiệt, oán hận, không khoan dung, lời nói độc địa",
+    "desc": "Queen of Swords — Nữ Hoàng Gươm: Sức Mạnh Của Trí Tuệ Và Sự Sáng Suốt",
+    "image": "assets/tarot/queen_of_swords.jpg"
+  },
+  {
+    "name": "King of Swords",
+    "suit": "Swords",
+    "number": 14,
+    "meaning_up": "tư duy sáng suốt, trí tuệ vượt trội, quyền uy, khách quan, lập luận sắc bén",
+    "meaning_rev": "lạm dụng quyền lực, phi lý trí, thiếu minh bạch, áp đặt, cứng nhắc",
+    "desc": "Trong tình yêu, King of Swords mang đến yêu cầu về sự rõ ràng và trung thực. Lá bài này thường chỉ ra một mối quan hệ được xây dựng trên nền tảng của sự tôn trọng, giao tiếp thẳng ",
+    "image": "assets/tarot/king_of_swords.jpg"
+  },
+  {
+    "name": "Ace of Pentacles",
+    "suit": "Pentacles",
+    "number": 1,
+    "meaning_up": "Cơ hội tài chính mới, Khởi đầu thịnh vượng, Tiềm năng vật chất",
+    "meaning_rev": "Bỏ lỡ cơ hội, Thiếu kế hoạch, Tiền bạc trì trệ",
+    "desc": "Giữa không trung, một bàn tay từ đám mây linh thiêng vươn ra, trao tặng một đồng xu vàng óng. Bên dưới là một khu vườn trù phú, một con đường mòn dẫn lối qua khải hoàn môn bằng lá ",
+    "image": "assets/tarot/ace_of_pentacles.jpg"
+  },
+  {
+    "name": "Two of Pentacles",
+    "suit": "Pentacles",
+    "number": 2,
+    "meaning_up": "cân bằng quyết định, sắp xếp ưu tiên, quản lý các lựa chọn",
+    "meaning_rev": "mất cân bằng, thiếu tổ chức, rối loạn",
+    "desc": "Trong dòng chảy bất tận của cuộc đời, Two of Pentacles hiện ra như một vũ công đang xoay mình giữa những con sóng. Lá bài không hứa hẹn sự tĩnh lặng, mà mời gọi ta tìm thấy sự cân ",
+    "image": "assets/tarot/two_of_pentacles.jpg"
+  },
+  {
+    "name": "Three of Pentacles",
+    "suit": "Pentacles",
+    "number": 3,
+    "meaning_up": "làm việc nhóm, hợp tác, cộng tác, tinh thần đồng đội, xây dựng, kiến tạo",
+    "meaning_rev": "thiếu tinh thần đồng đội, không hợp tác, bất đồng, vô tổ chức, thiếu kế hoạch",
+    "desc": "Về tài chính, Three of Pentacles khuyến khích việc lập kế hoạch cẩn thận và tìm kiếm lời khuyên từ các chuyên gia. Đây là lúc để làm việc cùng một nhà tư vấn tài chính, một kế toán",
+    "image": "assets/tarot/three_of_pentacles.jpg"
+  },
+  {
+    "name": "Four of Pentacles",
+    "suit": "Pentacles",
+    "number": 4,
+    "meaning_up": "An toàn tài chính, Ổn định tài chính, Tiết kiệm, Chắt chiu, Giữ gìn tài sản, Tích lũy",
+    "meaning_rev": "Phung phí, Tiêu xài lãng phí, Khó buông bỏ, Cố chấp, Thiếu linh hoạt, Mất kiểm soát tài chính",
+    "desc": "Khi Four of Pentacles xuất hiện ở chiều thẳng đứng, nó mang năng lượng của sự vững chãi, an toàn và quản lý tài sản một cách cẩn trọng. Bạn đã làm việc chăm chỉ để xây dựng nên một",
+    "image": "assets/tarot/four_of_pentacles.jpg"
+  },
+  {
+    "name": "Five of Pentacles",
+    "suit": "Pentacles",
+    "number": 5,
+    "meaning_up": "mất mát tài chính, khó khăn tiền bạc, nghèo đói, túng thiếu, bất an, lo lắng",
+    "meaning_rev": "hồi phục, vượt qua khó khăn, tìm thấy hy vọng, cải thiện tình hình, tìm được sự giúp đỡ",
+    "desc": "Five of Pentacles là lá bài chứa đựng năng lượng sâu sắc về sự thiếu thốn, mất mát và cả bài học về niềm tin trong những thời điểm thử thách. Năng lượng của nó, dù thẳng đứng hay n",
+    "image": "assets/tarot/five_of_pentacles.jpg"
+  },
+  {
+    "name": "Six of Pentacles",
+    "suit": "Pentacles",
+    "number": 6,
+    "meaning_up": "Hào phóng, Rộng lượng, Từ thiện, Chia sẻ tài sản, Cho đi",
+    "meaning_rev": "Ích kỷ, Keo kiệt, Nợ nần, Gánh nặng tài chính, Vay mượn không trả",
+    "desc": "Six of Pentacles là lá bài tượng trưng cho sự san sẻ, công bằng và cân bằng trong năng lượng cho và nhận. Lá bài mời gọi bạn nhìn vào sự hài hòa của các mối quan hệ, đặc biệt là tr",
+    "image": "assets/tarot/six_of_pentacles.jpg"
+  },
+  {
+    "name": "Seven of Pentacles",
+    "suit": "Pentacles",
+    "number": 7,
+    "meaning_up": "Tầm nhìn dài hạn, Kiên trì, Thu hoạch thành quả",
+    "meaning_rev": "Thiếu tầm nhìn dài hạn, Nản chí, Thiếu kiên nhẫn",
+    "desc": "Khi Seven of Pentacles xuất hiện ở chiều thẳng đứng, nó mô tả năng lượng của sự nỗ lực chăm chỉ, kiên nhẫn chờ đợi, và nhìn nhận lại kết quả của những công sức mình đã bỏ ra. Đây l",
+    "image": "assets/tarot/seven_of_pentacles.jpg"
+  },
+  {
+    "name": "Eight of Pentacles",
+    "suit": "Pentacles",
+    "number": 8,
+    "meaning_up": "Học nghề, Học việc, Rèn luyện kỹ năng, Trau dồi tay nghề, Chuyên tâm, Tinh thông",
+    "meaning_rev": "Cẩu thả, Làm việc hời hợt, Thiếu tập trung, Cầu toàn quá mức, Không chịu học hỏi, Không chịu cải thiện",
+    "desc": "Eight of Pentacles - Lá Bài Của Sự Tập Trung và Nỗ Lực Kiên Trì",
+    "image": "assets/tarot/eight_of_pentacles.jpg"
+  },
+  {
+    "name": "Nine of Pentacles",
+    "suit": "Pentacles",
+    "number": 9,
+    "meaning_up": "Sang trọng, xa hoa, Tự chủ, độc lập tài chính, An nhàn, sung túc",
+    "meaning_rev": "Khoe khoang, phô trương, Phụ thuộc, thiếu tự chủ, Lãng phí, bất ổn tài chính, Thành công rỗng tuếch, Gian lận, lừa dối",
+    "desc": "Nine of Pentacles — Lá Bài Của Tự Do và Thịnh Vượng Nội Tâm",
+    "image": "assets/tarot/nine_of_pentacles.jpg"
+  },
+  {
+    "name": "Ten of Pentacles",
+    "suit": "Pentacles",
+    "number": 10,
+    "meaning_up": "Tài lộc dồi dào, Gia đình sum vầy, Di sản, Thừa kế, Thành tựu vật chất, Ổn định lâu dài",
+    "meaning_rev": "Mâu thuẫn gia đình, Tranh chấp tài sản, Thất bại tài chính, Mất mát di sản, Bất ổn gia đình",
+    "desc": "Ten of Pentacles là lá bài của sự viên mãn, an ổn và sự thịnh vượng bền vững trong đời sống vật chất. Khi lá bài này xuất hiện, nó mở ra một câu chuyện vẽ nên bức tranh gia đình hạ",
+    "image": "assets/tarot/ten_of_pentacles.jpg"
+  },
+  {
+    "name": "Page of Pentacles",
+    "suit": "Pentacles",
+    "number": 11,
+    "meaning_up": "Hiện thực hóa ý tưởng, Cơ hội tài chính mới, Khởi đầu vật chất, Học hỏi về tài chính",
+    "meaning_rev": "Trì hoãn, Thiếu tiến bộ, Bỏ lỡ cơ hội, Không thực tế",
+    "desc": "Page of Pentacles — Lá Bài Của Những Khởi Đầu Thực Tế Và Học Hỏi Chân Thành",
+    "image": "assets/tarot/page_of_pentacles.jpg"
+  },
+  {
+    "name": "Knight of Pentacles",
+    "suit": "Pentacles",
+    "number": 12,
+    "meaning_up": "Chăm chỉ, Cần cù, Nỗ lực, Thận trọng, Thực tế, Kiên định",
+    "meaning_rev": "Trì trệ, Bế tắc, Chậm chạp, Chán nản, Thiếu động lực, Mắc kẹt",
+    "desc": "Khi Knight of Pentacles xuất hiện ở chiều thẳng đứng, nó mang đến năng lượng của sự kiên trì, trách nhiệm và sự chăm chỉ không ngừng nghỉ. Đây là lá bài của những người tận tâm, th",
+    "image": "assets/tarot/knight_of_pentacles.jpg"
+  },
+  {
+    "name": "Queen of Pentacles",
+    "suit": "Pentacles",
+    "number": 13,
+    "meaning_up": "Nuôi dưỡng, Ân cần, Thực tế, Thiết thực, Chu cấp, Nền tảng vật chất",
+    "meaning_rev": "Độc lập tài chính, Tự chủ tài chính, Chăm sóc bản thân, Quan tâm đến mình",
+    "desc": "Khi Queen of Pentacles xuất hiện ở chiều thẳng đứng, mô tả năng lượng của một nữ hoàng trưởng thành, biết yêu thương và chăm sóc. Bà đại diện cho hình ảnh một người phụ nữ vừa nhẹ ",
+    "image": "assets/tarot/queen_of_pentacles.jpg"
+  },
+  {
+    "name": "King of Pentacles",
+    "suit": "Pentacles",
+    "number": 14,
+    "meaning_up": "Thịnh vượng, giàu có, Lãnh đạo tài ba, quản lý giỏi",
+    "meaning_rev": "Tham lam, keo kiệt",
+    "desc": "King of Pentacles, vị vua của sự thịnh vượng và ổn định, là biểu tượng mạnh mẽ của năng lượng kiên định, trách nhiệm và thành tựu vật chất. Khi xuất hiện, lá bài mời gọi bạn áp dụn",
+    "image": "assets/tarot/king_of_pentacles.jpg"
+  }
+]
